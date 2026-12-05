@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>الطقس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <form id="searchForm" class="search">
+      <input id="cityInput" type="text" placeholder="اسم المدينة" autocomplete="off" />
+      <button type="submit">بحث</button>
+    </form>
+    <button id="locBtn" class="loc" type="button">موقعي</button>
+  </header>
+
+  <p id="status" class="status"></p>
+
+  <main id="content" class="hidden">
+
+    <section class="now">
+      <div class="now-left">
+        <div id="city" class="city">—</div>
+        <div id="updated" class="updated">—</div>
+      </div>
+      <div class="now-right">
+        <div class="temp"><span id="temp">—</span><span class="deg">°</span></div>
+        <div id="desc" class="desc">—</div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>الساعات القادمة</h2>
+      <div id="hours" class="hours"></div>
+    </section>
+
+    <section class="block">
+      <h2>الأيام السبعة القادمة</h2>
+      <div id="days" class="days"></div>
+    </section>
+
+    <section class="block">
+      <h2>التفاصيل</h2>
+      <div class="grid">
+        <div class="cell"><span>المحسوسة</span><b id="feels">—</b></div>
+        <div class="cell"><span>الرطوبة</span><b id="hum">—</b></div>
+        <div class="cell"><span>الرياح كم/س</span><b id="wind">—</b></div>
+        <div class="cell"><span>الضغط hPa</span><b id="press">—</b></div>
+        <div class="cell"><span>أشعة UV</span><b id="uv">—</b></div>
+        <div class="cell"><span>الشروق</span><b id="sunrise">—</b></div>
+        <div class="cell"><span>الغروب</span><b id="sunset">—</b></div>
+        <div class="cell"><span>المصدر</span><b>Open-Meteo</b></div>
+      </div>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
