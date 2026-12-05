@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>الطقس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <header class="top">
+    <h1>الطقس</h1>
+    <form id="searchForm" class="search">
+      <input id="cityInput" type="text" placeholder="اكتب اسم المدينة..." autocomplete="off" />
+      <button type="submit">بحث</button>
+    </form>
+    <button id="locBtn" class="loc" type="button">استخدم موقعي</button>
+  </header>
+
+  <p id="status" class="status"></p>
+
+  <main id="card" class="card hidden">
+    <div class="now">
+      <div class="now-main">
+        <span id="emoji" class="emoji">☀️</span>
+        <div>
+          <div class="temp"><span id="temp">--</span><span class="unit">°</span></div>
+          <div id="desc" class="desc">--</div>
+        </div>
+      </div>
+      <div class="place">
+        <div id="city" class="city">--</div>
+        <div id="feels" class="feels">--</div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span class="k">الرطوبة</span><span id="hum" class="v">--</span></div>
+      <div class="stat"><span class="k">الرياح</span><span id="wind" class="v">--</span></div>
+      <div class="stat"><span class="k">المحسوسة</span><span id="feels2" class="v">--</span></div>
+    </div>
+
+    <div id="days" class="days"></div>
+  </main>
+
+  <footer class="foot">البيانات من Open-Meteo</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
